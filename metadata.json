@@ -1,0 +1,6 @@
+{
+  "name": "Gerador de Contrato LuxAcademy",
+  "description": "Uma aplicação moderna e intuitiva para gerar contratos de prestação de serviços educacionais em PDF a partir dos dados da cliente.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
